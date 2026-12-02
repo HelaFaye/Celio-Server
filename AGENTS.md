@@ -73,5 +73,6 @@ This is a Node.js/TypeScript Socket.IO relay server for Celio multiplayer sessio
 - Coordinate protocol changes with GBLink firmware and the Switch LDN client; document compatibility and backport useful fixes to the source project.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent repository is `GB-Link/Celio-Server`. Canonical source repository: `Celio-Link/Celio-Server`.
 
 Review the actual GB-Link/Celio server lineage and Node.js/TypeScript/Socket.IO dependency versions. Keep firmware, web-client, and server event contracts synchronized.
